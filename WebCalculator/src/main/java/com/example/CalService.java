@@ -28,7 +28,7 @@ public class CalService {
 		{
 			return a/b;
 		}
-		return 0;
+		return 00;
 	}
 	
 	
